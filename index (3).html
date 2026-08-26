@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expenfour Network — Infrastruktur Jaringan & Internet Korporat</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'ex-bg': '#F8F9FA',
+                        'ex-dark': '#0F172A',
+                        'ex-blue': '#1D4ED8',
+                        'ex-pink': '#F472B6',
+                        'ex-gray': '#64748B',
+                        'ex-lightgray': '#F1F5F9'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="bg-ex-bg text-ex-dark antialiased selection:bg-ex-blue selection:text-white">
+
+    <!-- HEADER / NAVIGASI -->
+    <header class="fixed top-0 left-0 w-full z-50 bg-white/90 backdrop-blur-md border-b border-gray-200 shadow-sm">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <!-- Logo Minimalis -->
+            <a href="#" class="flex items-center gap-2 group">
+                <div class="w-8 h-8 bg-ex-dark text-white rounded flex items-center justify-center font-bold tracking-wider text-sm group-hover:bg-ex-blue transition-colors">
+                    EX
+                </div>
+                <span class="font-bold text-lg tracking-tight text-ex-dark">
+                    Expenfour<span class="text-ex-blue font-light">Network</span>
+                </span>
+            </a>
+
+            <!-- Menu Navigasi (Desktop) -->
+            <nav class="hidden md:flex items-center space-x-8 text-sm font-medium text-gray-600">
+                <a href="#solusi" class="hover:text-ex-blue transition-colors">Solusi Jaringan</a>
+                <a href="#keamanan" class="hover:text-ex-blue transition-colors">Keamanan</a>
+                <a href="#tentang" class="hover:text-ex-blue transition-colors">Tentang Kami</a>
+                <a href="#kontak" class="hover:text-ex-blue transition-colors">Kontak</a>
+            </nav>
+
+            <!-- Tombol Portal Klien -->
+            <div class="hidden md:flex items-center space-x-4">
+                <a href="#portal" class="bg-ex-dark text-white px-5 py-2.5 rounded-lg text-xs font-semibold tracking-wide hover:bg-ex-blue transition-all shadow-sm">
+                    Portal Klien
+                </a>
+            </div>
+
+            <!-- Mobile Menu Toggle Button -->
+            <button class="md:hidden text-ex-dark focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="relative min-h-screen flex items-center justify-center pt-24 pb-16 px-6 overflow-hidden bg-gradient-to-b from-white via-ex-lightgray to-ex-bg">
+        <!-- Dekorasi Background Halus -->
+        <div class="absolute top-1/4 right-10 w-96 h-96 bg-ex-blue/5 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-10 left-10 w-80 h-80 bg-ex-pink/5 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-5xl mx-auto text-center relative z-10">
+            <!-- Badge Tipis -->
+            <div class="inline-flex items-center gap-2 bg-white border border-gray-200 px-4 py-1.5 rounded-full text-xs font-medium text-ex-gray mb-6 shadow-sm">
+                <span class="w-2 h-2 rounded-full bg-ex-blue animate-pulse"></span>
+                Infrastruktur Jaringan Generasi Berikutnya untuk Perusahaan
+            </div>
+
+            <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight text-ex-dark mb-6 leading-tight">
+                Konektivitas Jaringan <span class="text-transparent bg-clip-text bg-gradient-to-r from-ex-blue to-indigo-600">Tanpa Batas</span> untuk Enterprise
+            </h1>
+
+            <p class="text-base md:text-lg text-ex-gray max-w-2xl mx-auto mb-10 font-normal leading-relaxed">
+                Menghadirkan tulang punggung telekomunikasi berkecepatan tinggi, latensi rendah, dan perlindungan siber berlapis untuk menopang transformasi digital bisnis Anda skala global.
+            </p>
+
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="#kontak" class="w-full sm:w-auto bg-ex-blue text-white px-8 py-3.5 rounded-lg text-sm font-semibold tracking-wide hover:bg-blue-700 transition-all shadow-md shadow-blue-500/20">
+                    Konsultasi Jaringan
+                </a>
+                <a href="#solusi" class="w-full sm:w-auto bg-white border border-gray-300 text-ex-dark px-8 py-3.5 rounded-lg text-sm font-semibold tracking-wide hover:bg-gray-50 transition-all shadow-sm">
+                    Jelajahi Solusi
+                </a>
+            </div>
+
+            <!-- Metrik Singkat di Bawah Hero -->
+            <div class="grid grid-cols-2 md:grid-cols-3 gap-6 mt-16 pt-12 border-t border-gray-200/80 max-w-3xl mx-auto text-center">
+                <div>
+                    <p class="text-2xl md:text-3xl font-bold text-ex-dark">99.9%</p>
+                    <p class="text-xs text-ex-gray uppercase tracking-wider mt-1">Guaranteed Uptime</p>
+                </div>
+                <div>
+                    <p class="text-2xl md:text-3xl font-bold text-ex-dark">&lt; 5ms</p>
+                    <p class="text-xs text-ex-gray uppercase tracking-wider mt-1">Ultra-Low Latency</p>
+                </div>
+                <div class="col-span-2 md:col-span-1">
+                    <p class="text-2xl md:text-3xl font-bold text-ex-dark">24/7/365</p>
+                    <p class="text-xs text-ex-gray uppercase tracking-wider mt-1">Network Operations Center</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION SOLUSI / LAYANAN (GRID 3 KOLOM) -->
+    <section id="solusi" class="py-24 px-6 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-xs font-semibold uppercase tracking-widest text-ex-blue mb-2 block">Solusi Korporat</span>
+                <h2 class="text-3xl md:text-4xl font-bold tracking-tight text-ex-dark">Layanan Infrastruktur Utama</h2>
+                <p class="text-ex-gray mt-3 text-sm md:text-base">Dirancang khusus untuk memenuhi standar ketat dan kebutuhan operasional perusahaan modern.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Layanan 1 -->
+                <div class="bg-ex-bg border border-gray-200 p-8 rounded-2xl hover:border-ex-blue transition-all duration-300 group shadow-sm hover:shadow-md">
+                    <div class="w-12 h-12 bg-white rounded-xl shadow-sm border border-gray-200 flex items-center justify-center text-ex-blue mb-6 group-hover:bg-ex-blue group-hover:text-white transition-colors">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-ex-dark mb-3">Dedicated Internet Access</h3>
+                    <p class="text-ex-gray text-sm leading-relaxed mb-6">
+                        Koneksi internet simetris 1:1 berkecepatan tinggi dengan jalur khusus yang tidak dibagi (unshared), menjamin stabilitas maksimum saat jam sibuk.
+                    </p>
+                    <a href="#kontak" class="inline-flex items-center text-xs font-semibold uppercase tracking-wider text-ex-blue group-hover:underline">
+                        Pelajari Lebih Lanjut &rarr;
+                    </a>
+                </div>
+
+                <!-- Layanan 2 -->
+                <div class="bg-ex-bg border border-gray-200 p-8 rounded-2xl hover:border-ex-blue transition-all duration-300 group shadow-sm hover:shadow-md">
+                    <div class="w-12 h-12 bg-white rounded-xl shadow-sm border border-gray-200 flex items-center justify-center text-ex-blue mb-6 group-hover:bg-ex-blue group-hover:text-white transition-colors">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-ex-dark mb-3">Managed Network Services</h3>
+                    <p class="text-ex-gray text-sm leading-relaxed mb-6">
+                        Pengelolaan jaringan end-to-end mulai dari SD-WAN, router, switch, hingga optimalisasi performa LAN/WAN oleh tim engineer bersertifikasi.
+                    </p>
+                    <a href="#kontak" class="inline-flex items-center text-xs font-semibold uppercase tracking-wider text-ex-blue group-hover:underline">
+                        Pelajari Lebih Lanjut &rarr;
+                    </a>
+                </div>
+
+                <!-- Layanan 3 -->
+                <div class="bg-ex-bg border border-gray-200 p-8 rounded-2xl hover:border-ex-blue transition-all duration-300 group shadow-sm hover:shadow-md">
+                    <div class="w-12 h-12 bg-white rounded-xl shadow-sm border border-gray-200 flex items-center justify-center text-ex-blue mb-6 group-hover:bg-ex-blue group-hover:text-white transition-colors">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 15a4 4 0 004 4h10a4 4 0 004-4M3 15a4 4 0 014-4h10a4 4 0 014 4M3 15V9a4 4 0 014-4h10a4 4 0 014 4v6"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-ex-dark mb-3">Cloud & Data Center Connectivity</h3>
+                    <p class="text-ex-gray text-sm leading-relaxed mb-6">
+                        Koneksi langsung privat (direct cloud interconnect) berkecepatan tinggi ke AWS, Microsoft Azure, Google Cloud, serta pusat data tier-3.
+                    </p>
+                    <a href="#kontak" class="inline-flex items-center text-xs font-semibold uppercase tracking-wider text-ex-blue group-hover:underline">
+                        Pelajari Lebih Lanjut &rarr;
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION KEUNGGULAN (KENAPA MEMILIH KAMI) -->
+    <section id="keamanan" class="py-24 px-6 bg-ex-bg border-y border-gray-200">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div>
+                <span class="text-xs font-semibold uppercase tracking-widest text-ex-blue mb-2 block">Keandalan Utama</span>
+                <h2 class="text-3xl md:text-4xl font-bold tracking-tight text-ex-dark mb-6">Kenapa Perusahaan Memilih Expenfour Network?</h2>
+                <p class="text-ex-gray text-sm md:text-base leading-relaxed mb-8">
+                    Kami memadukan redundansi jaringan serat optik tier-1, sistem pemantauan otomatis berbasis AI, serta perlindungan keamanan siber tingkat lanjut untuk menjaga bisnis Anda tetap beroperasi tanpa henti.
+                </p>
+
+                <div class="space-y-6">
+                    <div class="flex items-start gap-4">
+                        <div class="w-8 h-8 rounded-full bg-ex-blue/10 text-ex-blue flex items-center justify-center flex-shrink-0 mt-1 font-bold text-sm">✓</div>
+                        <div>
+                            <h4 class="font-bold text-ex-dark text-base mb-1">Uptime SLA 99.9% Terjamin</h4>
+                            <p class="text-xs text-ex-gray leading-relaxed">Komitmen garansi ketersediaan jaringan tertinggi yang didukung skema kompensasi transparan.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start gap-4">
+                        <div class="w-8 h-8 rounded-full bg-ex-blue/10 text-ex-blue flex items-center justify-center flex-shrink-0 mt-1 font-bold text-sm">✓</div>
+                        <div>
+                            <h4 class="font-bold text-ex-dark text-base mb-1">Dukungan Teknis NOC 24/7/365</h4>
+                            <p class="text-xs text-ex-gray leading-relaxed">Akses langsung ke Network Operations Center (NOC) dan engineer senior setiap saat terjadi gangguan.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start gap-4">
+                        <div class="w-8 h-8 rounded-full bg-ex-blue/10 text-ex-blue flex items-center justify-center flex-shrink-0 mt-1 font-bold text-sm">✓</div>
+                        <div>
+                            <h4 class="font-bold text-ex-dark text-base mb-1">Keamanan Tingkat Tinggi & Anti-DDoS</h4>
+                            <p class="text-xs text-ex-gray leading-relaxed">Proteksi proaktif terhadap serangan siber, enkripsi end-to-end, dan firewall enterprise-grade.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Kotak Visual Infografis Minimalis -->
+            <div class="bg-ex-dark text-white p-8 md:p-12 rounded-3xl shadow-xl relative overflow-hidden">
+                <div class="absolute -right-10 -bottom-10 w-60 h-60 bg-ex-blue/20 rounded-full blur-3xl"></div>
+                <h3 class="text-xl font-bold mb-4 tracking-wide">Pusat Operasi Jaringan Global</h3>
+                <p class="text-gray-400 text-sm mb-8 leading-relaxed">
+                    Sistem pemantauan real-time mendeteksi anomali jaringan dalam hitungan milidetik sebelum berdampak pada operasional bisnis Anda.
+                </p>
+                
+                <div class="space-y-4 font-mono text-xs">
+                    <div class="bg-white/5 border border-white/10 p-4 rounded-xl flex items-center justify-between">
+                        <span class="text-gray-300">CORE_ROUTER_JKT_01</span>
+                        <span class="text-emerald-400 font-bold">ONLINE [0.8ms]</span>
+                    </div>
+                    <div class="bg-white/5 border border-white/10 p-4 rounded-xl flex items-center justify-between">
+                        <span class="text-gray-300">BACKBONE_SGP_EX4</span>
+                        <span class="text-emerald-400 font-bold">ONLINE [4.1ms]</span>
+                    </div>
+                    <div class="bg-white/5 border border-white/10 p-4 rounded-xl flex items-center justify-between">
+                        <span class="text-gray-300">DDOS_SHIELD_ACTIVE</span>
+                        <span class="text-ex-pink font-bold">PROTECTED</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION TENTANG & KONTAK / KONSULTASI -->
+    <section id="tentang" class="py-24 px-6 bg-white">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+            <div>
+                <span class="text-xs font-semibold uppercase tracking-widest text-ex-blue mb-2 block">Tentang Kami</span>
+                <h2 class="text-3xl md:text-4xl font-bold tracking-tight text-ex-dark mb-6">Membangun Fondasi Digital Masa Depan Indonesia</h2>
+                <p class="text-ex-gray text-sm md:text-base leading-relaxed mb-6">
+                    Expenfour Network hadir sebagai penyedia layanan jaringan telekomunikasi korporat terdepan. Kami percaya bahwa konektivitas yang handal, cepat, dan aman adalah kunci utama pertumbuhan bisnis di era ekonomi digital modern.
+                </p>
+                <p class="text-ex-gray text-sm md:text-base leading-relaxed mb-8">
+                    Dengan pengalaman bertahun-tahun melayani sektor perbankan, manufaktur, e-commerce, hingga institusi pemerintahan, kami siap menjadi mitra strategis infrastruktur Anda.
+                </p>
+                <div class="flex items-center gap-6">
+                    <div>
+                        <p class="text-3xl font-extrabold text-ex-dark">500+</p>
+                        <p class="text-xs text-ex-gray uppercase tracking-wider mt-1">Klien Korporat</p>
+                    </div>
+                    <div class="h-10 w-px bg-gray-200"></div>
+                    <div>
+                        <p class="text-3xl font-extrabold text-ex-dark">15+</p>
+                        <p class="text-xs text-ex-gray uppercase tracking-wider mt-1">Kota Cakupan Utama</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Form Kontak -->
+            <div id="kontak" class="bg-ex-bg border border-gray-200 p-8 md:p-10 rounded-3xl shadow-sm">
+                <h3 class="text-xl font-bold text-ex-dark mb-2">Konsultasikan Kebutuhan Jaringan</h3>
+                <p class="text-ex-gray text-xs md:text-sm mb-6">Isi formulir di bawah ini dan tim ahli kami akan segera menghubungi Anda dalam 1x24 jam.</p>
+                
+                <form class="space-y-4">
+                    <div>
+                        <label class="block text-xs font-semibold text-ex-dark uppercase tracking-wider mb-1">Nama Lengkap</label>
+                        <input type="text" class="w-full bg-white border border-gray-300 rounded-lg px-4 py-3 text-sm text-ex-dark focus:outline-none focus:border-ex-blue transition-colors" placeholder="Masukkan nama Anda">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-ex-dark uppercase tracking-wider mb-1">Email Perusahaan</label>
+                        <input type="email" class="w-full bg-white border border-gray-300 rounded-lg px-4 py-3 text-sm text-ex-dark focus:outline-none focus:border-ex-blue transition-colors" placeholder="nama@perusahaan.com">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-ex-dark uppercase tracking-wider mb-1">Layanan yang Dibutuhkan</label>
+                        <select class="w-full bg-white border border-gray-300 rounded-lg px-4 py-3 text-sm text-ex-dark focus:outline-none focus:border-ex-blue transition-colors">
+                            <option>Dedicated Internet Access (DIA)</option>
+                            <option>Managed Network Services</option>
+                            <option>Cloud & Data Center Connectivity</option>
+                            <option>Lainnya</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-ex-dark uppercase tracking-wider mb-1">Pesan / Detail Kebutuhan</label>
+                        <textarea rows="3" class="w-full bg-white border border-gray-300 rounded-lg px-4 py-3 text-sm text-ex-dark focus:outline-none focus:border-ex-blue transition-colors" placeholder="Tuliskan spesifikasi atau cakupan lokasi..."></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-ex-dark text-white font-semibold text-sm py-3.5 rounded-lg hover:bg-ex-blue transition-all shadow-sm">
+                        Kirim Permintaan Konsultasi
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER KORPORAT -->
+    <footer class="bg-ex-dark text-white pt-16 pb-12 px-6 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-10 mb-12">
+            <!-- Kolom 1: Info Perusahaan -->
+            <div>
+                <div class="flex items-center gap-2 mb-4">
+                    <div class="w-7 h-7 bg-ex-blue text-white rounded flex items-center justify-center font-bold text-xs">
+                        EX
+                    </div>
+                    <span class="font-bold text-base tracking-tight text-white">
+                        Expenfour<span class="text-ex-pink font-light">Network</span>
+                    </span>
+                </div>
+                <p class="text-xs text-gray-400 leading-relaxed mb-4">
+                    Solusi infrastruktur jaringan dan internet korporat berkecepatan tinggi, tangguh, serta aman untuk menunjang produktivitas enterprise modern.
+                </p>
+                <p class="text-xs text-gray-400">
+                    Gedung Expenfour Tower, Lantai 18<br>Jl. Jend. Sudirman Kav. 52-53, Jakarta Selatan
+                </p>
+            </div>
+
+            <!-- Kolom 2: Solusi Jaringan -->
+            <div>
+                <h4 class="text-xs font-semibold uppercase tracking-widest text-gray-300 mb-4">Solusi Jaringan</h4>
+                <ul class="space-y-2.5 text-xs text-gray-400">
+                    <li><a href="#solusi" class="hover:text-white transition-colors">Dedicated Internet Access</a></li>
+                    <li><a href="#solusi" class="hover:text-white transition-colors">Managed Network Services</a></li>
+                    <li><a href="#solusi" class="hover:text-white transition-colors">Cloud & Data Center Interconnect</a></li>
+                    <li><a href="#solusi" class="hover:text-white transition-colors">SD-WAN Solutions</a></li>
+                </ul>
+            </div>
+
+            <!-- Kolom 3: Peta Situs -->
+            <div>
+                <h4 class="text-xs font-semibold uppercase tracking-widest text-gray-300 mb-4">Peta Situs</h4>
+                <ul class="space-y-2.5 text-xs text-gray-400">
+                    <li><a href="#" class="hover:text-white transition-colors">Beranda</a></li>
+                    <li><a href="#solusi" class="hover:text-white transition-colors">Solusi & Layanan</a></li>
+                    <li><a href="#keamanan" class="hover:text-white transition-colors">Keandalan & Keamanan</a></li>
+                    <li><a href="#tentang" class="hover:text-white transition-colors">Tentang Kami</a></li>
+                    <li><a href="#kontak" class="hover:text-white transition-colors">Kontak & Lokasi</a></li>
+                </ul>
+            </div>
+
+            <!-- Kolom 4: Kebijakan & Dukungan -->
+            <div>
+                <h4 class="text-xs font-semibold uppercase tracking-widest text-gray-300 mb-4">Kebijakan & Legal</h4>
+                <ul class="space-y-2.5 text-xs text-gray-400">
+                    <li><a href="#" class="hover:text-white transition-colors">Kebijakan Privasi (Privacy Policy)</a></li>
+                    <li><a href="#" class="hover:text-white transition-colors">Syarat & Ketentuan Layanan (ToS)</a></li>
+                    <li><a href="#" class="hover:text-white transition-colors">SLA & Jaminan Layanan</a></li>
+                    <li><a href="#" class="hover:text-white transition-colors">Sertifikasi & Kepatuhan</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto pt-8 border-t border-gray-800 text-center text-xs text-gray-500 tracking-wider">
+            &copy; 2026 PT Expenfour Network Indonesia. All Rights Reserved.
+        </div>
+    </footer>
+
+</body>
+</html>
